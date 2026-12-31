@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "support_win",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "phase_checks": {
+      "auxiliary": false,
+      "key": "phase_checks",
+      "note": "Exact tap and angle triples tested",
+      "ratio": null,
+      "raw": "4752",
+      "tex": "4752",
+      "word": "four thousand seven hundred fifty-two"
+    },
+    "row_energy": {
+      "auxiliary": false,
+      "key": "row_energy",
+      "note": "Sum of squared coefficients",
+      "ratio": null,
+      "raw": "252",
+      "tex": "252",
+      "word": "two hundred fifty-two"
+    },
+    "selected_mass": {
+      "auxiliary": false,
+      "key": "selected_mass",
+      "note": "Absolute sum on the three selected sites",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    }
+  }
+}
