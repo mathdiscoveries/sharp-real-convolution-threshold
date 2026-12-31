@@ -1,0 +1,1035 @@
+'SharpImpulseThresholdRealTwoTapConvolution.affine_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.affine_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.affine_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.affine_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.polynomial_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.side_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_controlled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_sine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.cosine_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.angular_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.scaled_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.angular_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.angular_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.angular_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.exponential_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.angular_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.extended_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.band_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.band_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.block_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cell_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.smooth_integral_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.wallis_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.wallis_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.central_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.overlap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.bounded_sup_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.unrestricted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.half_le_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gamma_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.coefficient_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.left_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.benefit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.benefit_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.benefit_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.empty_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.weight_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.unit_benefit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.zero_benefit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.score_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.score_not_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.slope_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.slope_off_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.curvature_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.curvature_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.logProfile_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.logProfile_not_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.direction_zero_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.direction_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.samePiece_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.samePiece_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.residual_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.residual_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.gaussianU_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.gaussianU_one_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.gaussianH_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.gaussianH_right_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.circleValue_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.circleValue_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.pair_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.pair_first_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.value_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.value_not_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.plus_test' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.plus_not_nil' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.minus_test' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.minus_not_nil' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.times_test' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.times_not_nil' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.floorP_test' depends on axioms: [propext]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.floorP_not_constant' depends on axioms: [propext]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.difference_positive' depends on axioms: [propext]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.difference_negative' depends on axioms: [propext]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.smooth_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.smooth_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.moment_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.moment_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.cellIntegral_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.cellIntegral_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.delayed_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.delayed_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.modulation_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.modulation_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.phaseCoefficient_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.phaseCoefficient_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.row_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.row_below_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.rowMass_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.rowMass_nonconstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.controlled_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.controlled_not_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.amplitude_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.amplitude_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.windowCoefficient_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.windowCoefficient_zero_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.windowEnvelope_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.windowEnvelope_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.phaseProfile_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.phaseProfile_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.constant_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.wave_needs_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.zero_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.DefinitionTests.window_needs_quality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.off_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delay_exclusion_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delay_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.shift_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delayed_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delayed_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delayed_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delayed_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.euler_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.modulation_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.demodulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.irrational_angles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.dense_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.align_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.difference_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_integral_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.removed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.three_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.piece_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.edge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.edge_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.edge_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.exponential_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_scale_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.even_taps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.even_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.even_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.even_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.flat_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.extended_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.central_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.binomial_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residue_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.win_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.binomial_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.monotone_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_eight_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delay_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.flat_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.band_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.radius_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.small_radius_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.circle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.half_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.half_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.circle_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.half_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.damping_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fresnel_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.damping_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.quadratic_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.damped_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.damped_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.expand_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sum_abs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.scale_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.optimal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.projection_le_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.lt_gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gain_curve_of_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.off_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.uniform_density_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gamma_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianU_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianU_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianU_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianH_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianH_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianH_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussianH_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_quotient_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_maximizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normal_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normal_integral_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normal_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_exp_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_int_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.raw_gaussian_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.grid_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.half_grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.grid_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.optimal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.grid_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.grid_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.grid_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tilt_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.cos_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tilt_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.local_cos_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.three_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_pos_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.wave_quality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.large_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.endpoint_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.slope_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.logProfile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.logProfile_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.level_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.inversion_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.linear_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.linear_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.linear_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.width_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.linear_win_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_gain_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_threshold_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gain_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.cutoff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.overlap_le_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.score_le_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.exact_size_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.allValues_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.smooth_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.model_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.direction_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.direction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.direction_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.consume_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.narrow_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.narrow_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.level_same_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residual_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.nine_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.moment_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.curvature_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.primitive_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.primitive_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interval_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.interval_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.overlap_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.borel_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reduced_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sqrt_average_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.overlap_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.allValues_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.response_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.energy_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pad_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pad_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pad_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gain_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delay_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.delay_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.segment_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.scaled_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normalize_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.root_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reciprocal_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.segment_concavity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.peak_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tap_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.realize_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.unit_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.phase_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_profile_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.chirp_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_profile_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_profile_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_profile_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.chirp_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.transform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.chirp_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.complex_dct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.factor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.factor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.factor_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.response_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.radial_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.unit_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.response_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.constant_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Certificate.value_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.product_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.product_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.table_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.table_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.check_prefix' depends on axioms: [propext, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_dct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weighted_log_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reciprocal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.separated_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ray_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ray_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sites_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ray_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sample_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.envelope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_window_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.fixed_phase_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_coefficient_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_coefficient_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.bounded_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.real_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.symmetric_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.center_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_center_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_width_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.group_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reduced_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reduced_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.density_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.extrapolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_extrapolate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.rolle_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tilt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tilt_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.slope_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.curvature_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.curvature_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gaussian_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.row_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sample_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.force_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sample_integral_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.envelope_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.cosine_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.strict_win_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.thresholds_finite_nonvacuous' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gain_limits_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.bounded_density_maximum_nonvacuous' does not depend on any axioms
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.ternary_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.ternary_excludes_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gap_four_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gap_five_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.ten_taps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.one_tap_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gain_at_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gain_not_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.threshold_at_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.threshold_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.overlap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.overlap_not_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.empty_product_full_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.allValues_exclude_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.empty_product_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.reducedValues_exclude_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gamma_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.gamma_not_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.erf_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.erf_not_one_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.tau_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Sanity.tau_not_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.profile_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.clamped_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tail_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.short_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.far_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.localized_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.signed_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.signed_integral_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.samePiece.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.samePiece.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.merge_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.sine_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_zoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_zoom_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.step_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.smooth_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.arcsine_substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tap_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.response_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.response_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normalized_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.log_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.directional_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.scaled_tilt_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.test_count_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.threshold_squeeze' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.threshold_of_gain_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ratio_of_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residual_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residual_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.stationary_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.moving_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.stationary_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.stationary_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.stationary_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pair_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pair_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.smooth_substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.pair_root_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.gamma_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ratio_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.remove_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.centered_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tau_at_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tau_sq_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tau_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_threshold_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_gain_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.ternary_threshold_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.reflected_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.flat_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tilt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.between_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.spectral_unimodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.root_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.residual_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.quadratic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.variation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.win_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.product_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.phase_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.sine_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.slope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.amplitude_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.wave_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.top_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weighted_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.mass_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.arcsine_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.root_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.integral_pos_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.weight_total_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.overlap_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.positive_full_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.tail_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.coefficient_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.normalized_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.wide_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.window_envelope_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.envelope_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.envelope_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.envelope_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Wave.envelope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.phase_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.coefficient_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.Window.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpImpulseThresholdRealTwoTapConvolution.critical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

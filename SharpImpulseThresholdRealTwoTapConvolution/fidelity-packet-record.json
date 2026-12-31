@@ -1,0 +1,170 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "b6de43c90131b5a260cf21751e0a593f070babae90d4c383d333f4915288496c",
+    "lake-manifest.json": "9f13e2e5c9db4de7918fe817196c8a52d000721e1be6bf4c3ab4a2756a2bdd58",
+    "lakefile.toml": "ac9aa2fc0a03b1680afbc4ce59b08f3fec037cc7e928161f1bf083d9832ff77f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "5e9dd18924cad6924708dd77c936f2cd2089e62a6e713dabf17c878b29eaca62",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+        "details": [
+          "InfSet.sInf",
+          "MeasureTheory.integral",
+          "Real.sqrt",
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+        "details": [
+          "Real.sqrt",
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum": "∃ (N : ℕ), True",
+      "SharpImpulseThresholdRealTwoTapConvolution.density_reduction": "True",
+      "SharpImpulseThresholdRealTwoTapConvolution.gain_limits": "∃ (ρ : ℝ) (K : ℕ → ℕ) (_ : 0 < ρ) (_ : ∀ (d : ℕ), 4 ≤ d → 2 ≤ K d) (_ : Filter.Tendsto (fun (d : ℕ) => ↑(K d) / ↑d) Filter.atTop (nhds ρ)), True",
+      "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit": "True",
+      "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds": "True",
+      "SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff": "∃ (A : Set ℝ) (d : ℕ) (k : ℕ) (_ : 4 ≤ d) (_ : 2 ≤ k), True",
+      "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio": "True",
+      "SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite": "∃ (d : ℕ) (_ : 4 ≤ d), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum": "41a83c69e23a50ed879404ef888603824ac5f12cd2e72c2840b8c1f5ec96bbc6",
+      "SharpImpulseThresholdRealTwoTapConvolution.density_reduction": "3ec14667a6d66269f35c2f6bccef04c045382afe925e4ef028d02c5b3756fda1",
+      "SharpImpulseThresholdRealTwoTapConvolution.gain_limits": "b6df298879b689b4a8e0d340fa3832b9b9b233361a169098093844e27dc48060",
+      "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit": "2a238d1b443ce82462370780411784da11db666f933a8549541df5a00b6d804f",
+      "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds": "99712c796186f7dbc7a164454386f4852ab8b9dda2974fb2df48e66c11a36b2f",
+      "SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff": "c3a2da325e2c0acfdd1aecc233921da3a7c19d6379c0b6020d000c8ee7c92cc3",
+      "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio": "e6f50a9889d19fa6df8ce05844b75b00c54099c785b5b0a0acda29853c10684c",
+      "SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite": "3d3ae429bc718b22215e398ab4af2936f27274564e43b2ec796df1497d11691c"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SharpImpulseThresholdRealTwoTapConvolution"
+}

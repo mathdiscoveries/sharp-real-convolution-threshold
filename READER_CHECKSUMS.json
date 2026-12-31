@@ -1,0 +1,156 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "fc7da3ed32a20d716d9b70748ddd703dc32fd9ff7d66069a4aba78eb4d24ef89",
+      "source_lines": 44,
+      "reader_sha256": "049cf9eda3bff4bee8c0ee79c128d0107412272cc8856b7d033c2d28bc08fee9",
+      "reader_lines": 134,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "5541e42f6f2e313b581a4854e059cf9a5a2e00361d9e02e92d867b5a053699ed",
+      "source_lines": 10,
+      "reader_sha256": "bb0910c70fbfd344c2e311843a44413a737f32b15c6660422915c99be16a0dce",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "d6266af3333a01663c87f53e5660abf8a15455d8dc8f10dccc5f1659205f6241",
+      "source_lines": 114,
+      "reader_sha256": "48c8a0e7a767ecc4ac61ae93eec8b73b9839a07e5fdcc4f8f6d0d92fa81e69cf",
+      "reader_lines": 116,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/Nine.lean",
+      "source_sha256": "ec0e63d5aa93e582c99543ebe69cb173c58502d970ec4b20e957c05d5bdbd3c7",
+      "source_lines": 103,
+      "reader_sha256": "ec0e63d5aa93e582c99543ebe69cb173c58502d970ec4b20e957c05d5bdbd3c7",
+      "reader_lines": 103,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9772498047ef5acacaad733158394f084ad4bb42fe20ca07597580ac18228939",
+      "dossier_code_sha256": "d9de6c9e476ba8a28bae07e333ac57a7c65248746b99616dc9d19c9c22a66f14",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/PhaseSlope.lean",
+      "source_sha256": "aaeb18feebb046e7ebbfc5bc0703c3615ffe95c6ed12920100586e757cd2354a",
+      "source_lines": 93,
+      "reader_sha256": "aaeb18feebb046e7ebbfc5bc0703c3615ffe95c6ed12920100586e757cd2354a",
+      "reader_lines": 93,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "215b59ebec6abf35aa27bcfbb39e8d1ec613b320e71227872152de239258b179",
+      "dossier_code_sha256": "d5394afdd26aaffe17635ef2f882c43865afb74c5acfaf3162ce56363e9ab5b0",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/WindowPhase.lean",
+      "source_sha256": "89fea02d8711ea9969288aab43dbd383cb8fefdac0ebba5fa0be6300bd79e79e",
+      "source_lines": 394,
+      "reader_sha256": "89fea02d8711ea9969288aab43dbd383cb8fefdac0ebba5fa0be6300bd79e79e",
+      "reader_lines": 394,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d008ec7fa18586839db25d058d5eba445abb8af108a330a1a217844260a0cc96",
+      "dossier_code_sha256": "1e76e97788256b7b37ac15b664a2b88fe817d81f37af030e79ae7d3119e45e58",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/fidelity-packet-record.json",
+      "source_sha256": "1d4d89ab257dcdcf838d0c28fb5470e1bd1d6985fd248d35b1abfedd30223bf3",
+      "source_lines": 175,
+      "reader_sha256": "356fa03c4326f11f53b828d03ab273ed98568d764b69c34880f06f760c6c6720",
+      "reader_lines": 170,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/fidelity.json",
+      "source_sha256": "bb9aea5b7e94207e6d335af565646a2fccfaf164385154c0daa9dda45b70000f",
+      "source_lines": 317,
+      "reader_sha256": "c50465e9647024bfcd798dfb82ef9dbf60d2f4aa26e724eaf897205eceab2edd",
+      "reader_lines": 300,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SharpImpulseThresholdRealTwoTapConvolution/receipt.json",
+      "source_sha256": "87c4bb2b081adf5c6c1af7837207b62b310ba26a51a09978227d71bbe4c77d03",
+      "source_lines": 5536,
+      "reader_sha256": "66d9afa299b377d9887a3f46d0928f5fe19237aa11b330cfda0ac4474edd19ec",
+      "reader_lines": 5166,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "1c9d04f075be3205dd94a613ed4c272acb7046fb2bf1f0b29f7f5d96229ac160",
+      "source_lines": 312,
+      "reader_sha256": "db8c2f6fc0e1339c0713dc1895efcbf77c23dff479113741f775e54ccad71441",
+      "reader_lines": 312,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "4f6404e95049cddf1b15d7f1971792b89f3a544c0cbfd2109a64d643efda032d",
+      "source_lines": 75,
+      "reader_sha256": "867f5505c8e741d3505b396b0125cea61df2062ee0da822bda2afad62429d185",
+      "reader_lines": 77,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

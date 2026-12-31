@@ -1,0 +1,275 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.allValues",
+      "type": "Set ℕ → Set ℝ",
+      "value": "fun (sizes : Set ℕ) =>\n  {v : ℝ |\n    ∃ (n : ℕ) (t : Fin n → ℝ) (E : Set ℝ),\n      n ∈ sizes ∧\n        (∀ (i : Fin n), |t i| ≤ 1) ∧\n          MeasureTheory.NullMeasurableSet E MeasureTheory.volume ∧\n            E ⊆ Set.Ioo (-1) 1 ∧\n              0 < MeasureTheory.volume.real E ∧\n                v = SharpImpulseThresholdRealTwoTapConvolution.overlap (fun (x : ℝ) => ∏ i : Fin n, (1 + t i * x)) E}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) => 2 / √Real.pi * ∫ (v : ℝ) in 0..u, Real.exp (-v ^ 2)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+      "type": "Set ℝ → ℕ → ℕ → ℝ",
+      "value": "fun (A : Set ℝ) (d k : ℕ) =>\n  sSup\n    {v : ℝ |\n      ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (c : ℝ) (S : Finset ℕ) (σ : ℕ → ℝ),\n        1 ≤ L ∧\n          (∀ (i : Fin L), a i ∈ A ∧ b i ∈ A) ∧\n            SharpImpulseThresholdRealTwoTapConvolution.sites L d k S ∧\n              (∀ j ∈ S, σ j = -1 ∨ σ j = 1) ∧\n                v =\n                  ↑k -\n                    ∑ j ∈ Finset.range (L + 1),\n                      (c * (SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff j -\n                          if j ∈ S then σ j else 0) ^\n                        2}",
+      "value_typed": "fun (A : Set ℝ) (d k : ℕ) =>\n  sSup\n    {v : ℝ |\n      ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (c : ℝ) (S : Finset ℕ) (σ : ℕ → ℝ),\n        1 ≤ L ∧\n          (∀ (i : Fin L), a i ∈ A ∧ b i ∈ A) ∧\n            SharpImpulseThresholdRealTwoTapConvolution.sites L d k S ∧\n              (∀ j ∈ S, σ j = -1 ∨ σ j = 1) ∧\n                v =\n                  (↑k : ℝ) -\n                    ∑ j ∈ Finset.range (L + 1),\n                      (c * ((SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff : ℕ → ℝ) j -\n                          if j ∈ S then σ j else 0) ^\n                        2}"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpImpulseThresholdRealTwoTapConvolution.gamma.eq_1",
+          "statement": "SharpImpulseThresholdRealTwoTapConvolution.gamma = (2 * sSup (SharpImpulseThresholdRealTwoTapConvolution.reducedValues Set.univ))⁻¹"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "type": "ℝ",
+      "value": "(2 * sSup (SharpImpulseThresholdRealTwoTapConvolution.reducedValues Set.univ))⁻¹"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "type": "(ℝ → ℝ) → Set ℝ → ℝ",
+      "value": "fun (F : ℝ → ℝ) (E : Set ℝ) =>\n  have w := fun (x : ℝ) => F x / √(1 - x ^ 2);\n  (∫ (x : ℝ) in E, √(w x / ∫ (y : ℝ) in Set.Ioo (-1) 1, w y)) ^ 2 / MeasureTheory.volume.real E"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.reducedValues",
+      "type": "Set ℕ → Set ℝ",
+      "value": "fun (sizes : Set ℕ) =>\n  {v : ℝ |\n    ∃ (m : ℕ) (t : Fin m → ℝ) (n : Fin m → ℕ) (E : Set ℝ),\n      m ≤ 9 ∧\n        Function.Injective t ∧\n          (∀ (i : Fin m), t i ≠ 0 ∧ |t i| ≤ 1 ∧ 0 < n i) ∧\n            ∑ i : Fin m, n i ∈ sizes ∧\n              (∃ (J : Fin 3 → Set ℝ), (∀ (i : Fin 3), (J i).OrdConnected) ∧ E = ⋃ (i : Fin 3), J i) ∧\n                E ⊆ Set.Ioo (-1) 1 ∧\n                  0 < MeasureTheory.volume.real E ∧\n                    v =\n                      SharpImpulseThresholdRealTwoTapConvolution.overlap\n                        (fun (x : ℝ) => ∏ i : Fin m, (1 + t i * x) ^ n i) E}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.response",
+      "type": "{L : ℕ} → (Fin L → ℝ) → (Fin L → ℝ) → Polynomial ℝ",
+      "value": "fun {L : ℕ} (a b : Fin L → ℝ) => ∏ i : Fin L, (Polynomial.C (a i) + Polynomial.C (b i) * Polynomial.X)",
+      "value_typed": "fun {L : ℕ} (a b : Fin L → ℝ) =>\n  ∏ i : Fin L, ((Polynomial.C : ℝ → Polynomial ℝ) (a i) + (Polynomial.C : ℝ → Polynomial ℝ) (b i) * Polynomial.X)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.sites",
+      "type": "ℕ → ℕ → ℕ → Finset ℕ → Prop",
+      "value": "fun (L d k : ℕ) (S : Finset ℕ) => S ⊆ Finset.range (L + 1) ∧ S.card = k ∧ ∀ i ∈ S, ∀ j ∈ S, i ≠ j → d ≤ i.dist j"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "type": "ℝ",
+      "value": "(sSup {v : ℝ | ∃ (u : ℝ), 0 < u ∧ v = √(2 * Real.pi) * SharpImpulseThresholdRealTwoTapConvolution.erf u ^ 2 / u})⁻¹"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.ternary",
+      "type": "Set ℝ",
+      "value": "{-1, 0, 1}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.threshold",
+      "type": "Set ℝ → ℕ → ℕ",
+      "value": "fun (A : Set ℝ) (d : ℕ) => sInf {k : ℕ | 2 ≤ k ∧ 1 < SharpImpulseThresholdRealTwoTapConvolution.gain A d k}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "details": [
+        "MeasureTheory.integral",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "details": [
+        "InfSet.sInf",
+        "MeasureTheory.integral",
+        "Real.sqrt",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "details": [
+        "Real.sqrt",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum",
+      "statement": "∀ (N : ℕ), ∃ (v : ℝ), IsGreatest (SharpImpulseThresholdRealTwoTapConvolution.allValues (Set.Iic N)) v ∧ IsGreatest (SharpImpulseThresholdRealTwoTapConvolution.reducedValues (Set.Iic N)) v",
+      "statement_sha256": "41a83c69e23a50ed879404ef888603824ac5f12cd2e72c2840b8c1f5ec96bbc6"
+    },
+    {
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+      "statement": "sSup (SharpImpulseThresholdRealTwoTapConvolution.allValues Set.univ) = sSup (SharpImpulseThresholdRealTwoTapConvolution.reducedValues Set.univ)",
+      "statement_sha256": "3ec14667a6d66269f35c2f6bccef04c045382afe925e4ef028d02c5b3756fda1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+      "statement": "∀ (ρ : ℝ) (K : ℕ → ℕ), 0 < ρ → (∀ (d : ℕ), 4 ≤ d → 2 ≤ K d) → Filter.Tendsto (fun (d : ℕ) => ↑(K d) / ↑d) Filter.atTop (nhds ρ) → Filter.Tendsto (fun (d : ℕ) => SharpImpulseThresholdRealTwoTapConvolution.gain Set.univ d (K d)) Filter.atTop (nhds (max 1 (ρ / SharpImpulseThresholdRealTwoTapConvolution.gamma))) ∧ Filter.Tendsto (fun (d : ℕ) => SharpImpulseThresholdRealTwoTapConvolution.gain SharpImpulseThresholdRealTwoTapConvolution.ternary d (K d)) Filter.atTop (nhds (max 1 (ρ / SharpImpulseThresholdRealTwoTapConvolution.tau))) ∧ (ρ < SharpImpulseThresholdRealTwoTapConvolution.gamma → ∀ᶠ (d : ℕ) in Filter.atTop, SharpImpulseThresholdRealTwoTapConvolution.gain Set.univ d (K d) = 1) ∧ (ρ < SharpImpulseThresholdRealTwoTapConvolution.tau → ∀ᶠ (d : ℕ) in Filter.atTop, SharpImpulseThresholdRealTwoTapConvolution.gain SharpImpulseThresholdRealTwoTapConvolution.ternary d (K d) = 1)",
+      "statement_sha256": "b6df298879b689b4a8e0d340fa3832b9b9b233361a169098093844e27dc48060",
+      "statement_typed": "∀ (ρ : ℝ) (K : ℕ → ℕ), 0 < ρ → (∀ (d : ℕ), 4 ≤ d → 2 ≤ K d) → Filter.Tendsto (fun (d : ℕ) => (↑(K d) : ℝ) / (↑d : ℝ)) Filter.atTop (nhds ρ) → Filter.Tendsto (fun (d : ℕ) => SharpImpulseThresholdRealTwoTapConvolution.gain Set.univ d (K d)) Filter.atTop (nhds (max 1 (ρ / SharpImpulseThresholdRealTwoTapConvolution.gamma))) ∧ Filter.Tendsto (fun (d : ℕ) => SharpImpulseThresholdRealTwoTapConvolution.gain SharpImpulseThresholdRealTwoTapConvolution.ternary d (K d)) Filter.atTop (nhds (max 1 (ρ / SharpImpulseThresholdRealTwoTapConvolution.tau))) ∧ (ρ < SharpImpulseThresholdRealTwoTapConvolution.gamma → ∀ᶠ (d : ℕ) in Filter.atTop, SharpImpulseThresholdRealTwoTapConvolution.gain Set.univ d (K d) = 1) ∧ (ρ < SharpImpulseThresholdRealTwoTapConvolution.tau → ∀ᶠ (d : ℕ) in Filter.atTop, SharpImpulseThresholdRealTwoTapConvolution.gain SharpImpulseThresholdRealTwoTapConvolution.ternary d (K d) = 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "statement": "have K := fun (d : ℕ) =>\n  sInf\n    {k : ℕ |\n      2 ≤ k ∧\n        ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (S : Finset ℕ),\n          1 ≤ L ∧\n            S ⊆ Finset.range (L + 1) ∧\n              S.card = k ∧\n                (∀ i ∈ S, ∀ j ∈ S, i ≠ j → d ≤ i.dist j) ∧\n                  have P := ∏ i : Fin L, (Polynomial.C (a i) + Polynomial.C (b i) * Polynomial.X);\n                  ∑ j ∈ Finset.range (L + 1), P.coeff j ^ 2 < (∑ j ∈ S, |P.coeff j|) ^ 2};\nhave I := Set.Ioo (-1) 1;\nhave w := fun (n : ℕ) (t : Fin n → ℝ) (x : ℝ) => (∏ i : Fin n, (1 + t i * x)) / √(1 - x ^ 2);\nhave R := sSup {v : ℝ | ∃ (n : ℕ) (t : Fin n → ℝ) (E : Set ℝ), (∀ (i : Fin n), |t i| ≤ 1) ∧ MeasurableSet E ∧ E ⊆ I ∧ 0 < MeasureTheory.volume.real E ∧ v = (∫ (x : ℝ) in E, √(w n t x / ∫ (y : ℝ) in I, w n t y)) ^ 2 / MeasureTheory.volume.real E};\nhave γ := (2 * R)⁻¹;\n(∀ (d : ℕ), 4 ≤ d → 2 ≤ K d) ∧ 1 / 2 < γ ∧ γ < 0.503874 ∧ Filter.Tendsto (fun (d : ℕ) => ↑(K d) / ↑d) Filter.atTop (nhds γ)",
+      "statement_sha256": "2a238d1b443ce82462370780411784da11db666f933a8549541df5a00b6d804f",
+      "statement_typed": "have K := fun (d : ℕ) =>\n  sInf\n    {k : ℕ |\n      2 ≤ k ∧\n        ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (S : Finset ℕ),\n          1 ≤ L ∧\n            S ⊆ Finset.range (L + 1) ∧\n              S.card = k ∧\n                (∀ i ∈ S, ∀ j ∈ S, i ≠ j → d ≤ i.dist j) ∧\n                  have P := ∏ i : Fin L, ((Polynomial.C : ℝ → Polynomial ℝ) (a i) + (Polynomial.C : ℝ → Polynomial ℝ) (b i) * Polynomial.X);\n                  ∑ j ∈ Finset.range (L + 1), (P.coeff : ℕ → ℝ) j ^ 2 < (∑ j ∈ S, |(P.coeff : ℕ → ℝ) j|) ^ 2};\nhave I := Set.Ioo (-1) 1;\nhave w := fun (n : ℕ) (t : Fin n → ℝ) (x : ℝ) => (∏ i : Fin n, (1 + t i * x)) / √(1 - x ^ 2);\nhave R := sSup {v : ℝ | ∃ (n : ℕ) (t : Fin n → ℝ) (E : Set ℝ), (∀ (i : Fin n), |t i| ≤ 1) ∧ MeasurableSet E ∧ E ⊆ I ∧ 0 < MeasureTheory.volume.real E ∧ v = (∫ (x : ℝ) in E, √(w n t x / ∫ (y : ℝ) in I, w n t y)) ^ 2 / MeasureTheory.volume.real E};\nhave γ := (2 * R)⁻¹;\n(∀ (d : ℕ), 4 ≤ d → 2 ≤ K d) ∧ 1 / 2 < γ ∧ γ < 0.503874 ∧ Filter.Tendsto (fun (d : ℕ) => (↑(K d) : ℝ) / (↑d : ℝ)) Filter.atTop (nhds γ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+      "statement": "Filter.Tendsto (fun (d : ℕ) => ↑(SharpImpulseThresholdRealTwoTapConvolution.threshold Set.univ d) / ↑d) Filter.atTop (nhds SharpImpulseThresholdRealTwoTapConvolution.gamma) ∧ Filter.Tendsto (fun (d : ℕ) => ↑(SharpImpulseThresholdRealTwoTapConvolution.threshold SharpImpulseThresholdRealTwoTapConvolution.ternary d) / ↑d) Filter.atTop (nhds SharpImpulseThresholdRealTwoTapConvolution.tau) ∧ 1 / 2 < SharpImpulseThresholdRealTwoTapConvolution.gamma ∧ SharpImpulseThresholdRealTwoTapConvolution.gamma < 0.503874 ∧ 0.503874 < 0.51 ∧ 0.51 < SharpImpulseThresholdRealTwoTapConvolution.tau ∧ 0.5617340 < SharpImpulseThresholdRealTwoTapConvolution.tau ∧ SharpImpulseThresholdRealTwoTapConvolution.tau < 0.5617341",
+      "statement_sha256": "99712c796186f7dbc7a164454386f4852ab8b9dda2974fb2df48e66c11a36b2f",
+      "statement_typed": "Filter.Tendsto (fun (d : ℕ) => (↑(SharpImpulseThresholdRealTwoTapConvolution.threshold Set.univ d) : ℝ) / (↑d : ℝ)) Filter.atTop (nhds SharpImpulseThresholdRealTwoTapConvolution.gamma) ∧ Filter.Tendsto (fun (d : ℕ) => (↑(SharpImpulseThresholdRealTwoTapConvolution.threshold SharpImpulseThresholdRealTwoTapConvolution.ternary d) : ℝ) / (↑d : ℝ)) Filter.atTop (nhds SharpImpulseThresholdRealTwoTapConvolution.tau) ∧ 1 / 2 < SharpImpulseThresholdRealTwoTapConvolution.gamma ∧ SharpImpulseThresholdRealTwoTapConvolution.gamma < 0.503874 ∧ 0.503874 < 0.51 ∧ 0.51 < SharpImpulseThresholdRealTwoTapConvolution.tau ∧ 0.5617340 < SharpImpulseThresholdRealTwoTapConvolution.tau ∧ SharpImpulseThresholdRealTwoTapConvolution.tau < 0.5617341"
+    },
+    {
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff",
+      "statement": "∀ (A : Set ℝ) (d k : ℕ), 4 ≤ d → 2 ≤ k → (1 < SharpImpulseThresholdRealTwoTapConvolution.gain A d k ↔ ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (S : Finset ℕ), 1 ≤ L ∧ (∀ (i : Fin L), a i ∈ A ∧ b i ∈ A) ∧ SharpImpulseThresholdRealTwoTapConvolution.sites L d k S ∧ ∑ j ∈ Finset.range (L + 1), (SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff j ^ 2 < (∑ j ∈ S, |(SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff j|) ^ 2)",
+      "statement_sha256": "c3a2da325e2c0acfdd1aecc233921da3a7c19d6379c0b6020d000c8ee7c92cc3",
+      "statement_typed": "∀ (A : Set ℝ) (d k : ℕ), 4 ≤ d → 2 ≤ k → (1 < SharpImpulseThresholdRealTwoTapConvolution.gain A d k ↔ ∃ (L : ℕ) (a : Fin L → ℝ) (b : Fin L → ℝ) (S : Finset ℕ), 1 ≤ L ∧ (∀ (i : Fin L), a i ∈ A ∧ b i ∈ A) ∧ SharpImpulseThresholdRealTwoTapConvolution.sites L d k S ∧ ∑ j ∈ Finset.range (L + 1), ((SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff : ℕ → ℝ) j ^ 2 < (∑ j ∈ S, |((SharpImpulseThresholdRealTwoTapConvolution.response a b).coeff : ℕ → ℝ) j|) ^ 2)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+      "statement": "Filter.Tendsto (fun (d : ℕ) => ↑(SharpImpulseThresholdRealTwoTapConvolution.threshold SharpImpulseThresholdRealTwoTapConvolution.ternary d) / ↑(SharpImpulseThresholdRealTwoTapConvolution.threshold Set.univ d)) Filter.atTop (nhds (SharpImpulseThresholdRealTwoTapConvolution.tau / SharpImpulseThresholdRealTwoTapConvolution.gamma)) ∧ 1.1148 < SharpImpulseThresholdRealTwoTapConvolution.tau / SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "statement_sha256": "e6f50a9889d19fa6df8ce05844b75b00c54099c785b5b0a0acda29853c10684c",
+      "statement_typed": "Filter.Tendsto (fun (d : ℕ) => (↑(SharpImpulseThresholdRealTwoTapConvolution.threshold SharpImpulseThresholdRealTwoTapConvolution.ternary d) : ℝ) / (↑(SharpImpulseThresholdRealTwoTapConvolution.threshold Set.univ d) : ℝ)) Filter.atTop (nhds (SharpImpulseThresholdRealTwoTapConvolution.tau / SharpImpulseThresholdRealTwoTapConvolution.gamma)) ∧ 1.1148 < SharpImpulseThresholdRealTwoTapConvolution.tau / SharpImpulseThresholdRealTwoTapConvolution.gamma"
+    },
+    {
+      "name": "SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite",
+      "statement": "∀ (d : ℕ), 4 ≤ d → IsLeast {k : ℕ | 2 ≤ k ∧ 1 < SharpImpulseThresholdRealTwoTapConvolution.gain Set.univ d k} (SharpImpulseThresholdRealTwoTapConvolution.threshold Set.univ d) ∧ IsLeast {k : ℕ | 2 ≤ k ∧ 1 < SharpImpulseThresholdRealTwoTapConvolution.gain SharpImpulseThresholdRealTwoTapConvolution.ternary d k} (SharpImpulseThresholdRealTwoTapConvolution.threshold SharpImpulseThresholdRealTwoTapConvolution.ternary d)",
+      "statement_sha256": "3d3ae429bc718b22215e398ab4af2936f27274564e43b2ec796df1497d11691c"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+    "SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff",
+    "SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite",
+    "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+    "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+    "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+    "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+    "SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

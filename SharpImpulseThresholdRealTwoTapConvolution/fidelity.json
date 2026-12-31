@@ -1,0 +1,300 @@
+{
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "sources_sha256": "c1ba02545425958064615157008ffe3f5d5645d67a22f52c1d5312dc117ea4bf",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 597,
+    "compared_theorems": 8,
+    "supporting": 589,
+    "note": "axiom_reports counts the standalone #print axioms queries in SharpImpulseThresholdRealTwoTapConvolution/Verify.lean, not all declarations in the project. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "We determine how many widely spaced unit spikes a chain of real two-tap filters needs to fit better than a single delayed spike. As the required gap grows, the minimum count divided by the gap converges to a constant strictly between 0.5 and 0.503874. We give an exact formula by optimizing over densities on an interval.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "lean_statement_sha256": "2a238d1b443ce82462370780411784da11db666f933a8549541df5a00b6d804f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The backtranslation and Lean statement match C1 in full: K(d) is the natural infimum of strict coefficient-win counts k >= 2 across all positive finite depths L >= 1, arbitrary real two-tap chains, and k-site subsets of {0, ..., L} with pairwise distance at least d; the theorem proves 2 <= K(d) for every d >= 4 (ruling out the Nat.sInf empty-set fallback), 1/2 < gamma < 0.503874, and K(d)/d -> gamma = (2R)^{-1} where R optimizes the arcsine-weighted product overlap over all finite tilt lists in [-1, 1] and positive-length Borel subsets of (-1, 1) (proved equal to the Lebesgue-measurable supremum in borel_values and gamma_borel)."
+    },
+    {
+      "id": "C2",
+      "is_main": false,
+      "informal_statement": "We call (1) greater than one a strict win.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.strict_win_iff",
+      "lean_statement_sha256": "c3a2da325e2c0acfdd1aecc233921da3a7c19d6379c0b6020d000c8ee7c92cc3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpImpulseThresholdRealTwoTapConvolution.Sanity.strict_win_iff_nonvacuous",
+      "justification": "The backtranslation and Lean statement prove for every subset A of ℝ and all d >= 4, k >= 2 that 1 < gain A d k holds if and only if there exist L >= 1, taps a, b in A, and k sites S in {0, ..., L} separated by at least d with sum_{j=0}^L (coeff j)^2 < (sum_{j in S} |coeff j|)^2. This clears the denominator cleanly, handles the zero response and empty alphabet without division-by-zero distortion, and matches the strict-win equivalence of C2 verbatim."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "The thresholds are finite for every \\(d\\ge4\\)",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.thresholds_finite",
+      "lean_statement_sha256": "3d3ae429bc718b22215e398ab4af2936f27274564e43b2ec796df1497d11691c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpImpulseThresholdRealTwoTapConvolution.Sanity.thresholds_finite_nonvacuous",
+      "justification": "For every d >= 4, the Lean theorem proves IsLeast {k : ℕ | 2 <= k ∧ 1 < gain A d k} (threshold A d) for both A = Set.univ and A = ternary. Asserting IsLeast proves membership (nonemptiness of each winning set, hence finiteness of both thresholds) together with minimality, eliminating the Nat.sInf empty-set fallback across the entire stated range d >= 4."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "The least winning counts divided by the gap tend to the density constant for real taps and to the Gaussian constant for ternary taps, with the stated strict numerical bounds.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+      "lean_statement_sha256": "99712c796186f7dbc7a164454386f4852ab8b9dda2974fb2df48e66c11a36b2f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The backtranslation and Lean statement establish all eight conjuncts simultaneously: Tendsto (fun d => (threshold Set.univ d : ℝ) / d) atTop (𝓝 gamma), Tendsto (fun d => (threshold ternary d : ℝ) / d) atTop (𝓝 tau), and the six strict inequalities 1/2 < gamma, gamma < 0.503874, 0.503874 < 0.51, 0.51 < tau, 0.5617340 < tau, and tau < 0.5617341, matching C4 exactly with gamma defined from reducedValues and tau from the Gaussian erf supremum."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "In particular \\(K_T(d)/K_{\\mathbb R}(d)\\to\\tau/\\gamma>1.1148\\).",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+      "lean_statement_sha256": "e6f50a9889d19fa6df8ce05844b75b00c54099c785b5b0a0acda29853c10684c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The backtranslation and Lean statement prove both Tendsto (fun d => (threshold ternary d : ℝ) / threshold Set.univ d) atTop (𝓝 (tau / gamma)) and 1.1148 < tau / gamma. Because thresholds_finite gives 2 <= threshold Set.univ d for d >= 4 and sharp_thresholds gives gamma > 1/2, both denominators are nonzero in the limit."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "If the count is at least two at every gap from four onwards and the count per gap tends to a positive finite limit, each gain tends to the maximum of one and that limit divided by the critical constant, and equals one for all large gaps when the limit is below the constant.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+      "lean_statement_sha256": "b6df298879b689b4a8e0d340fa3832b9b9b233361a169098093844e27dc48060",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpImpulseThresholdRealTwoTapConvolution.Sanity.gain_limits_nonvacuous",
+      "justification": "The backtranslation and Lean statement match C6 completely: given any rho > 0 and K : ℕ -> ℕ with 2 <= K d for every d >= 4 and (K d : ℝ) / d -> rho, the theorem proves gain Set.univ d (K d) -> max 1 (rho / gamma), gain ternary d (K d) -> max 1 (rho / tau), eventual equality gain Set.univ d (K d) = 1 when rho < gamma, and eventual equality gain ternary d (K d) = 1 when rho < tau. Leaving K(0..3) unconstrained aligns with the problem's d >= 4 domain."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "The value of \\(R\\) is unchanged if one allows arbitrarily many distinct factors and arbitrary measurable subsets of positive length.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+      "lean_statement_sha256": "3ec14667a6d66269f35c2f6bccef04c045382afe925e4ef028d02c5b3756fda1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The backtranslation and Lean statement prove sSup (allValues Set.univ) = sSup (reducedValues Set.univ), where allValues Set.univ allows arbitrary finite tilt lists in [-1, 1] (covering all distinct factor counts via group_tilts) and arbitrary Lebesgue null-measurable subsets of (-1, 1) of positive real measure, while reducedValues Set.univ restricts to at most 9 distinct nonzero tilts in [-1, 1] with positive multiplicities and a union of at most 3 order-connected subsets (intervals). Both sets are proved nonempty and bounded above by 1, ruling out any Real.sSup fallback."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "For every fixed integer \\(N\\ge0\\), the supremum with \\(\\sum_i n_i\\le N\\) is a maximum and the same reduction to nine factors and three intervals holds.",
+      "lean_theorem": "SharpImpulseThresholdRealTwoTapConvolution.bounded_density_maximum",
+      "lean_statement_sha256": "41a83c69e23a50ed879404ef888603824ac5f12cd2e72c2840b8c1f5ec96bbc6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The backtranslation and Lean statement prove for every N : ℕ (including N = 0) that there exists v : ℝ which is simultaneously the greatest element (IsGreatest) of allValues (Set.Iic N) and of reducedValues (Set.Iic N). Because zero tilts multiply by 1 and repeated tilts collect into powers (group_tilts), allValues (Set.Iic N) matches arbitrary distinct nonzero factors with sum of multiplicities at most N, establishing both attainment and the 9-factor, 3-interval reduction."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.density_reduction",
+      "kind": "junk_value_api",
+      "justification": "Safe: both allValues Set.univ and reducedValues Set.univ are nonempty (empty_product_full_interval, empty_product_reduced) and bounded above by 1 (allValues_le_one, reduced_subset), with supremum strictly in (0, 1) (unrestricted_bounds, uniform_density_gap), so Real.sSup never hits its empty or unbounded fallback."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "kind": "division_operator",
+      "justification": "Safe: the sole division is 2 / Real.sqrt Real.pi, whose denominator is strictly positive since Real.pi > 0."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "kind": "junk_value_api",
+      "justification": "Safe: Real.pi > 0 prevents the Real.sqrt nonpositive fallback, and v ↦ Real.exp (-(v ^ 2)) is continuous on ℝ, so it is IntervalIntegrable on 0..u for every u : ℝ and intervalIntegral never triggers its non-integrable fallback."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+      "kind": "junk_value_api",
+      "justification": "Safe: the set inside Real.sSup is always bounded above by k (a sum of real squares is nonnegative). For A = Set.univ and A = ternary with d >= 1, k >= 1, delay_gain shows 1 <= gain A d k (nonempty). In strict_win_iff with arbitrary A, if A = ∅ the set is empty so gain ∅ d k = 0 and both sides of 1 < gain ∅ d k ↔ ∃ ... are False."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: both subtractions in (k : ℝ) - ∑ j ∈ Finset.range (L + 1), (c * (response a b).coeff j - (if j ∈ S then σ j else 0)) ^ 2 take place in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gain_limits",
+      "kind": "division_operator",
+      "justification": "Safe: (K d : ℝ) / d is evaluated along Filter.atTop where d >= 1 eventually (the d = 0 value does not affect the limit), and ρ / gamma, ρ / tau divide by gamma > 1/2 > 0 and tau > 0.5617340 > 0."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "kind": "division_operator",
+      "justification": "Safe: 2 * sSup (reducedValues Set.univ) > 0 by density_reduction and unrestricted_bounds, so the real inverse never divides by zero."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "kind": "junk_value_api",
+      "justification": "Safe: reducedValues Set.univ is nonempty (empty_product_reduced) and bounded above by 1 (reduced_subset, allValues_le_one), so Real.sSup evaluates to the true supremum."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "kind": "division_operator",
+      "justification": "Safe on all theorem domains: allValues, reducedValues, and real_impulse_limit enforce |t i| <= 1, E ⊆ Set.Ioo (-1) 1, and 0 < volume.real E, ensuring 1 - x^2 > 0 on (-1, 1), positive denominator integral ∫ y in Ioo (-1) 1, w y > 0 (weight_total_pos), and nonzero volume.real E."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "kind": "junk_value_api",
+      "justification": "Safe on all theorem domains: for |t i| <= 1 on (-1, 1), 1 - x^2 > 0 and w x > 0 (weight_pos), and both w and √(w / ∫ w) are integrable (weight_integrable, root_integrable), so neither Real.sqrt nor MeasureTheory.integral triggers a fallback value."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "kind": "division_operator",
+      "justification": "Safe: on I = Set.Ioo (-1) 1 with |t i| <= 1 and 0 < volume.real E, 1 - x^2 > 0, ∫ y in I, w n t y > 0, and volume.real E > 0; R > 0 implies 2 * R > 0 for (2 * R)⁻¹; and (K d : ℝ) / d is taken along Filter.atTop where d >= 1 eventually."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "kind": "junk_value_api",
+      "justification": "Safe: the theorem explicitly asserts ∀ d, 4 <= d -> 2 <= K d, ruling out the Nat.sInf empty-set value 0 for every d >= 4; R is the supremum of a nonempty set bounded above by 1 (borel_values, unrestricted_bounds); and all square roots and Bochner integrals are positive and integrable on I."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.real_impulse_limit",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - x ^ 2 is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.sharp_thresholds",
+      "kind": "division_operator",
+      "justification": "Safe: (threshold A d : ℝ) / d is taken along Filter.atTop where d >= 1 eventually, and 1 / 2 has nonzero denominator 2."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "kind": "division_operator",
+      "justification": "Safe: the set comprehension restricts to 0 < u so division by u never divides by zero, and the supremum is strictly positive (tau_at_max, tau_bounds), so the outer inverse never inverts zero."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "kind": "junk_value_api",
+      "justification": "Safe: 2 * Real.pi > 0 for Real.sqrt, and the set attains a positive finite maximum at a unique b in (0.98993908284, 0.98993908285) (gaussian_maximizer, tau_at_max), so Real.sSup never hits its fallback."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold",
+      "kind": "junk_value_api",
+      "justification": "Safe: thresholds_finite proves IsLeast {k : ℕ | 2 <= k ∧ 1 < gain A d k} (threshold A d) for A = Set.univ and A = ternary at every d >= 4, ruling out the Nat.sInf empty-set value 0; the atTop limits in sharp_thresholds and threshold_ratio depend only on d >= 4."
+    },
+    {
+      "declaration": "SharpImpulseThresholdRealTwoTapConvolution.threshold_ratio",
+      "kind": "division_operator",
+      "justification": "Safe: thresholds_finite proves 2 <= threshold Set.univ d for all d >= 4, so the sequence denominator is nonzero along Filter.atTop, and sharp_thresholds proves 1/2 < gamma so tau / gamma has strictly positive denominator."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.response",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the real polynomial ∏ i : Fin L, (C (a i) + C (b i) * X) for any natural number L and arbitrary functions a, b : Fin L → ℝ. The definition itself imposes no constraint on L, a, or b (for L = 0 the empty product is 1); positive depth 1 ≤ L is imposed by gain, strict_win_iff, and real_impulse_limit."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.sites",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that the finite set S of natural numbers satisfies S ⊆ Finset.range (L + 1), S.card = k, and d ≤ Nat.dist i j for all distinct i, j ∈ S. The definition itself imposes no lower bound on L, d, or k. The definition gain takes only depths L ≥ 1. The definition threshold takes only counts k ≥ 2. The hypothesis 4 ≤ d is in strict_win_iff and thresholds_finite, and 2 ≤ k is a hypothesis of strict_win_iff. In gain_limits the counts satisfy 2 ≤ K d for every d ≥ 4."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.gain",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the real supremum (Real.sSup) of (k : ℝ) - ∑ j ∈ Finset.range (L + 1), (c * (response a b).coeff j - (if j ∈ S then σ j else 0)) ^ 2 over all L ≥ 1, tap functions a, b : Fin L → ℝ with values in A, real scalars c, finite sets S satisfying sites L d k S, and functions σ : ℕ → ℝ taking values in {-1, 1} on S. The definition itself imposes no constraint on A, d, or k, and Real.sSup evaluates to 0 if the set is empty (for instance when A = ∅) or unbounded above; cutoffs 4 ≤ d and 2 ≤ k are imposed by strict_win_iff, thresholds_finite, and gain_limits."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.ternary",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the three-element subset {-1, 0, 1} of ℝ."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.threshold",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the natural-number infimum (Nat.sInf) of {k : ℕ | 2 ≤ k ∧ 1 < gain A d k}. The definition itself imposes no constraint on A or d, and Nat.sInf returns 0 if the set is empty; nonemptiness and minimality (IsLeast) for A = Set.univ and A = ternary at every d ≥ 4 are proved by thresholds_finite."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.tau",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines (sSup {v : ℝ | ∃ u : ℝ, 0 < u ∧ v = Real.sqrt (2 * Real.pi) * erf u ^ 2 / u})⁻¹ using Mathlib's Real.sSup, Real.sqrt, total real division, and total real inverse. Although 0 < u inside the set comprehension ensures nonzero u, Real.sSup returns 0 on an empty or unbounded-above set and 0⁻¹ = 0; strict bounds 0.5617340 < tau < 0.5617341 are proved in sharp_thresholds."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.erf",
+      "discipline": "stat-ml",
+      "canonical_reference": "Abramowitz and Stegun, Handbook of Mathematical Functions, Section 7.1, eq. 7.1.1; stated in the problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines 2 / Real.sqrt Real.pi * ∫ v in (0 : ℝ)..u, Real.exp (-(v ^ 2)) for arbitrary u : ℝ using Mathlib's oriented interval integral, total real division, and Real.sqrt. The definition itself imposes no sign restriction on u; positive arguments 0 < u are selected in tau."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.gamma",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement (opening definitions)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the real constant (2 * sSup (reducedValues Set.univ))⁻¹. Under Lean's total conventions, Real.sSup returns 0 if the set were empty or unbounded above and 0⁻¹ = 0; strict bounds 1 / 2 < gamma < 0.503874 are proved in sharp_thresholds."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.reducedValues",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement and Proof Section 2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the set of values overlap (fun x => ∏ i, (1 + t i * x) ^ n i) E over all m ≤ 9, injective t : Fin m → ℝ with t i ≠ 0 and |t i| ≤ 1, positive multiplicities n : Fin m → ℕ with (∑ i, n i) ∈ sizes, and sets E ⊆ Set.Ioo (-1 : ℝ) 1 with 0 < volume.real E that are unions of three order-connected subsets J : Fin 3 → Set ℝ (which may be empty, degenerate, or overlapping). The definition itself imposes no constraint on sizes (when 0 ∈ sizes, m = 0 gives empty sum 0 and empty product 1); density_reduction and gamma instantiate sizes = Set.univ, and bounded_density_maximum instantiates sizes = Set.Iic N."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.overlap",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement and Proof Section 2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Sets w x := F x / Real.sqrt (1 - x ^ 2) and defines (∫ x in E, Real.sqrt (w x / (∫ y in Set.Ioo (-1 : ℝ) 1, w y))) ^ 2 / volume.real E for arbitrary F : ℝ → ℝ and E : Set ℝ. The definition itself imposes no positivity, integrability, measurability, or inclusion hypotheses on F or E: real division returns 0 on a zero denominator (including |x| ≥ 1, vanishing denominator integral, or volume.real E = 0 for null or infinite-measure E), Real.sqrt returns 0 on nonpositive arguments, and the Bochner integral returns 0 on non-integrable integrands. Hypotheses on E (E ⊆ Set.Ioo (-1 : ℝ) 1 and 0 < volume.real E) and on F are imposed by allValues and reducedValues."
+    },
+    {
+      "decl": "SharpImpulseThresholdRealTwoTapConvolution.allValues",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; problem statement and Proof Section 2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the set of values overlap (fun x => ∏ i, (1 + t i * x)) E over all n ∈ sizes, functions t : Fin n → ℝ with |t i| ≤ 1 for every i, and Lebesgue null-measurable sets E ⊆ Set.Ioo (-1 : ℝ) 1 with 0 < volume.real E. The definition itself imposes no constraint on sizes (so allValues ∅ is empty, and when 0 ∈ sizes the empty product ∏ i : Fin 0 is 1); density_reduction instantiates sizes = Set.univ and bounded_density_maximum instantiates sizes = Set.Iic N."
+    }
+  ],
+  "shipped_source_files": 136
+}

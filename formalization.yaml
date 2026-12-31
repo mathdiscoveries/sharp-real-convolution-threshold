@@ -1,0 +1,312 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The sharp real convolution threshold"
+  description: "Lean 4 formalization of real and ternary two-tap convolution at arbitrary positive finite depth. For real taps and for ternary taps, the least number of unit impulses at pairwise distances at least d that a chain fits strictly better than a single delay, divided by d, converges as d grows. The real limit is an explicit density constant strictly between 0.5 and 0.503874. The ternary limit is a Gaussian constant between 0.5617340 and 0.5617341. Both gain curves are proved, with eventual equality to one below the critical ratio. For integer gaps of at least four and counts of at least two, the library characterizes a strict improvement over one by a coefficient inequality and proves existence of least winning counts for both alphabets. The density optimization reduces to nine distinct nonzero tilts and three intervals, with common attainment at each finite total multiplicity bound. All eight compared statements are proved. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/sharp-real-convolution-threshold"
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+
+classification:
+  arxiv: ["cs.LG", "math.CA"]
+  msc2020: ["42A16", "68T07"]
+
+sources:
+  - title: "The sharp real convolution threshold"
+    authors: ["Tyler B. Hughes"]
+    id: "https://doi.org/10.5281/zenodo.25818409"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25818409"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The library proves the theorem of the companion paper as real_impulse_limit, strict_win_iff, thresholds_finite, sharp_thresholds, threshold_ratio, gain_limits, density_reduction and bounded_density_maximum. Companion page: https://mathdiscoveries.org/results/sharp-real-convolution-threshold."
+  - title: "Sharp asymptotics of the minimum missed fraction and halfspace depth of high-dimensional grids"
+    authors: ["Tyler B. Hughes"]
+    id: "https://github.com/mathdiscoveries/cheese-cut-4d-law-deepen-8762d751bad4"
+    type: paper
+    location: "Fourier peak localization"
+    relationship: adapts
+    author_endorsement: participated
+    note: "The written argument for gain_limits adapts localization at separate Fourier peaks. The Lean proof of real_upper uses a smooth cutoff about a single peak on the open half-circle and stationary phase (together with a bounded-phase argument), while real_lower selects integer coefficient windows and uses stationary phase for a fixed smooth amplitude."
+  - title: "Weight Precision Sets the Exponent of the Smallest ReLU Gram Eigenvalue on the Sign Cube"
+    authors: ["Tyler B. Hughes"]
+    id: "https://github.com/mathdiscoveries/quantized-weight-relu-gram-exponent-law-disprove"
+    type: paper
+    location: "Centered trigonometric factorization"
+    relationship: adapts
+    author_endorsement: participated
+    note: "The written argument for the ternary part of gain_limits adapts the centered sine and cosine factorization. The Lean proof of ternary_velocity instead computes the imaginary logarithmic derivative directly."
+  - title: "Integral concentration of idempotent trigonometric polynomials with gaps"
+    authors:
+      - "Aline Bonami"
+      - "Szilárd Gy. Révész"
+    id: "https://arxiv.org/abs/0707.3023"
+    type: paper
+    location: "Theorem 7"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Concerns the share of the integral of an idempotent trigonometric polynomial on a set when its frequencies have large gaps. It does not treat correlation with a real two-tap response, the quantity in real_impulse_limit."
+  - title: "Concentration of the integral norm of idempotents"
+    authors:
+      - "Aline Bonami"
+      - "Szilárd Gy. Révész"
+    id: "https://arxiv.org/abs/0811.4576"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Concerns concentration of the L¹ norm of idempotent trigonometric polynomials. Related to the separated frequencies in gain_limits."
+  - title: "Optimal periodicity searching: Revisiting the Fast Folding Algorithm for large-scale pulsar surveys"
+    authors:
+      - "V. Morello"
+      - "E. D. Barr"
+      - "B. W. Stappers"
+      - "E. F. Keane"
+      - "A. G. Lyne"
+    id: "https://arxiv.org/abs/2004.03701"
+    type: paper
+    location: "Gaussian boxcar efficiency"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Gives the signal-to-noise ratio of a Gaussian pulse in a contiguous window, with a numerical maximum. Up to scaling its square is the function whose supremum defines tau in sharp_thresholds."
+  - title: "An Inequality for Coefficients of the Real-rooted Polynomials"
+    authors:
+      - "Jeremy J. F. Guo"
+    id: "https://arxiv.org/abs/2012.03530"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bounds coefficients of polynomials with only real zeros. Related to the response polynomials in strict_win_iff."
+  - title: "Geometry of Linear Convolutional Networks"
+    authors:
+      - "Kathlén Kohn"
+      - "Thomas Merkh"
+      - "Guido Montúfar"
+      - "Matthew Trager"
+    id: "https://arxiv.org/abs/2108.01538"
+    type: paper
+    location: "Lemmas 4.2 and 6.3"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Describes the functions and squared-error objectives of linear convolutional networks through polynomial factorization. This is the setting of strict_win_iff."
+  - title: "Function Space and Critical Points of Linear Convolutional Networks"
+    authors:
+      - "Kathlén Kohn"
+      - "Guido Montúfar"
+      - "Vahid Shahverdi"
+      - "Matthew Trager"
+    id: "https://arxiv.org/abs/2304.05752"
+    type: paper
+    location: "Theorem 2.11"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Characterizes critical points of linear convolutional networks. Related to the optimization in gain_limits."
+  - title: "Algebraic Complexity and Neurovariety of Linear Convolutional Networks"
+    authors:
+      - "Vahid Shahverdi"
+    id: "https://arxiv.org/abs/2401.16613"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Counts the complex critical points in optimization of linear convolutional networks. Related to the optimization in gain_limits."
+  - title: "The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue"
+    authors: ["Roelof Koekoek", "René F. Swarttouw"]
+    id: "https://arxiv.org/abs/math/9602214"
+    type: paper
+    location: "Full text, Krawtchouk generating function"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The finite generating function at parameter one half identifies the coefficients of the signed binomial products in gain_limits."
+  - title: "Asymptotic analysis of the Krawtchouk polynomials by the WKB method"
+    authors:
+      - "Diego Dominici"
+    id: "https://arxiv.org/abs/math/0501042"
+    type: paper
+    location: "Abstract and equation (1)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Gives asymptotic approximations of Krawtchouk polynomials. At p=q=1/2, the coefficient of z^j in (1+z)^a(1−z)^b is (−2)^j times Dominici’s K_j(b) with N=a+b, by his equation (1). Account separately for any overall sign or delay."
+  - title: "Asymptotic properties of Krawtchouk polynomials"
+    authors:
+      - "I. I. Sharapudinov"
+    id: "https://doi.org/10.1007/bf01158428"
+    type: paper
+    location: "Mathematical Notes of the Academy of Sciences of the USSR (1988), bibliographic record and review abstract only"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Uniform asymptotics of Krawtchouk polynomials in a restricted range of degrees. Related to the ternary part of gain_limits."
+
+  - title: Strong asymptotics for Krawtchouk polynomials
+    authors:
+    - Mourad E. H. Ismail
+    - Plamen Simeonov
+    id: https://doi.org/10.1016/S0377-0427(98)00183-6
+    type: paper
+    location: "Journal of Computational and Applied Mathematics (1998), abstract only"
+    relationship: background
+    author_endorsement: not-contacted
+    note: The abstract describes strong asymptotics and zeros. The gain problem optimizes separated sites.
+
+  - title: The Riemannian Geometry Associated to Gradient Flows of Linear Convolutional Networks
+    authors:
+    - El Mehdi Achour
+    - Kathlén Kohn
+    - Holger Rauhut
+    id: https://arxiv.org/abs/2507.06367
+    type: paper
+    location: abstract only
+    relationship: background
+    author_endorsement: not-contacted
+    note: Studies the geometry of learning dynamics in linear convolutional networks.
+
+  - title: The higher order asymptotic expansion of the Krawtchouk polynomials
+    authors:
+    - Aleksei Minabutdinov
+    id: https://arxiv.org/abs/1508.07421
+    type: paper
+    location: full text, expansion theorem
+    relationship: background
+    author_endorsement: not-contacted
+    note: The bounded central variable and fixed degree in the Hermite expansion differ from arbitrary varying rows.
+
+  - title: A moment ratio bound for polynomials and some extremal properties of Krawchouk polynomials and Hamming spheres
+    authors:
+    - Naomi Kirshner
+    - Alex Samorodnitsky
+    id: https://arxiv.org/abs/1909.11929
+    type: paper
+    location: full text, introduction
+    relationship: background
+    author_endorsement: not-contacted
+    note: Compares moments on the Boolean cube, which weights levels by multiplicity.
+
+  - title: A sharp uniform bound for the distribution of sums of Bernoulli trials
+    authors:
+    - Jean-Bernard Baillon
+    - Roberto Cominetti
+    - José Vaisman
+    id: https://arxiv.org/abs/0806.2350
+    type: paper
+    location: full text, binomial comparison
+    relationship: background
+    author_endorsement: not-contacted
+    note: The binomial atom bound is related to the collision estimate for thresholds_finite.
+
+  - title: Convolution powers of complex functions on Z
+    authors:
+    - Persi Diaconis
+    - Laurent Saloff-Coste
+    id: https://arxiv.org/abs/1205.6490
+    type: paper
+    location: full text, Bernoulli walk example
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: Parity in the Bernoulli walk gives the even lattice mechanism of the lower construction for gain_limits.
+
+  - title: On the convolution powers of complex functions on Z
+    authors:
+    - Evan Randles
+    - Laurent Saloff-Coste
+    id: https://arxiv.org/abs/1212.4700
+    type: paper
+    location: full text, main results
+    relationship: background
+    author_endorsement: not-contacted
+    note: Studies local behavior of repeated convolution of a fixed complex sequence.
+
+  - title: Local Limit Theorems for Complex Functions on Z^d
+    authors:
+    - Evan Randles
+    id: https://arxiv.org/abs/2201.01319
+    type: paper
+    location: full text, local limit statements
+    relationship: background
+    author_endorsement: not-contacted
+    note: Gives local limits for convolution powers under conditions on Fourier maxima.
+
+  - title: 'Generalized Gaussian Estimates and Local Limit Theorems for Discrete Convolution Powers of Complex Functions: The d-dimensional case'
+    authors:
+    - Pedro H. Alves
+    - Evan Randles
+    - José M. Valdovinos
+    id: https://arxiv.org/abs/2602.13437
+    type: paper
+    location: full text, expansion and error estimates
+    relationship: background
+    author_endorsement: not-contacted
+    note: Higher order Gaussian estimates for a fixed kernel provide context for gain_limits with varying taps.
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "SharpImpulseThresholdRealTwoTapConvolution"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "SharpImpulseThresholdRealTwoTapConvolution/Verify.lean"
+  sanity_file: "SharpImpulseThresholdRealTwoTapConvolution/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 8
+  exact_claims: 8
+  total_claims: 8
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - id: "https://github.com/mathdiscoveries/cheese-cut-4d-law-deepen-8762d751bad4"
+    relationship: independent
+    note: "Separate Lean development on grid depth and missed fractions."
+  - id: "https://github.com/mathdiscoveries/quantized-weight-relu-gram-exponent-law-disprove"
+    relationship: independent
+    note: "Separate Lean development on ReLU Gram eigenvalues."
+
+status:
+  scope: "All eight compared statements. Counts of axioms and placeholders refer to the proved library."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lake builds individual modules. Verify.lean prints the axioms of the proved declarations."
+      prompting_notes: "AI systems translated the specification and developed proofs from the companion mathematical text."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The Lean 4 kernel checked the library and Verify.lean reports the axioms. Challenge.lean contains the comparison statements with specification placeholders. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "The proofs use a binomial residue class for all-gap finiteness and a compactified scalar cutoff for density optimization. A piecewise polynomial minorant gives the real upper bound. The Gaussian enclosure is proved. Reflected products give a uniform density gap and the strict real lower bound. The ternary lower construction uses direct binomial estimates and the ternary upper bound uses a global reciprocal envelope. The real upper bound uses a smooth cutoff, a lower bound on the frequency spread of every strict win, and compactness in place of explicit error exponents. The real lower construction uses a selection of fixed grid cells by fractional weights, maximizing offsets within windows, and dominated convergence."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "SharpImpulseThresholdRealTwoTapConvolution"
+  theorems:
+    - name: "real_impulse_limit"
+      informal: "For real taps the least count from two onwards with a strict coefficient win at integer gap d, divided by d, tends to 1/(2R), where R is the supremum of the squared integral of the square root of the density over a Borel subset of (-1,1) divided by its positive length. The limit lies strictly between 0.5 and 0.503874, and the least count is at least two at gaps from four onwards."
+    - name: "strict_win_iff"
+      informal: "For arbitrary tap alphabets, gaps at least four and counts at least two, strict gain above one is equivalent to a feasible response whose sum of absolute coefficients on the support exceeds its full Euclidean norm."
+    - name: "thresholds_finite"
+      informal: "Each integer gap at least four admits a least winning count from two onwards for real taps and for ternary taps."
+    - name: "sharp_thresholds"
+      informal: "The least winning counts divided by the gap tend to the density constant for real taps and to the Gaussian constant for ternary taps, with the stated strict numerical bounds."
+    - name: "threshold_ratio"
+      informal: "The ratio of the ternary to the real least winning count tends to the quotient of the two constants, which exceeds 1.1148."
+    - name: "gain_limits"
+      informal: "If the count is at least two at every gap from four onwards and the count per gap tends to a positive finite limit, each gain tends to the maximum of one and that limit divided by the critical constant, and equals one for all large gaps when the limit is below the constant."
+    - name: "density_reduction"
+      informal: "The supremum over finite lists of tilts in [-1,1] and positive-length Lebesgue measurable subsets of (-1,1) equals the reduced supremum."
+    - name: "bounded_density_maximum"
+      informal: "At every nonnegative integer total multiplicity bound the two density families attain a common greatest value."
